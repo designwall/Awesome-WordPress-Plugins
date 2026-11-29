@@ -258,7 +258,7 @@ It’s powerful enough for corporate sites, yet simple for blogs
 
 ## Custom Blocks and Fields
 
-- [Gutenberg Control Blocks](https://gutenbergcontrolblocks.com/) - A paid plugin for developers who build their own Gutenberg blocks from a block.json, a JSON list of fields and a PHP template, with no React and no build step. Clients edit text, images and repeating items on the page.
+- [Gutenberg Control Blocks](https://gutenbergcontrolblocks.com/) - A paid plugin for developers who build functional Gutenberg blocks, such as sliders, tabs and custom layouts with their own editing controls and nested blocks. Clients edit on the page, and each block is a block.json, a JSON list of fields and a PHP template.
 
 ## Categories
 
