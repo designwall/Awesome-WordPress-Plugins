@@ -33,6 +33,7 @@ If you'd like to know more about the people who are putting this together you ca
 - [forums](#forums)
 - [Newsletters](#newsletters)
 - [Categories](#categories)
+- [Analytics](#analytics)
 
 ## Gallery
 
@@ -269,6 +270,11 @@ It’s powerful enough for corporate sites, yet simple for blogs
 - [Remove Category URL](https://wordpress.org/plugins/remove-category-url/) - This plugin removes '/category' from your category permalinks. (e.g. `/category/my-category/` to `/my-category/`)
 - [Category Sticky Post](https://wordpress.org/plugins/category-sticky-post/) - Mark a post to be placed at the top of a specified category archive. It's sticky posts specifically for categories.
 - [Category Color](https://wordpress.org/plugins/category-color/) - Easily set a custom color per Post Category and use the colors in your WordPress templates to spice up your theme.
+
+
+## Analytics
+
+- [Hitsteps Web Analytics](https://wordpress.org/plugins/hitsteps-visitor-manager/) - See who is on your WordPress or WooCommerce site right now, where visitors came from, and what they do with real-time visitor journeys, click heatmaps, session recordings, and order tracking. Includes a 7-day trial, with paid plans starting at $19/month.
 
 
 ## License
