@@ -193,6 +193,8 @@ It’s powerful enough for corporate sites, yet simple for blogs
 - [Woocommerce SEO](http://codecanyon.net/item/woocommerce-seo/3881769?ref=WPExplorer) - The Woocommerce SEO plugins makes a numbers of additions and improvements to Woocommerce to make getting that elusive number one position little easier.
 - [Product Countdown WordPress Plugin](http://codecanyon.net/item/product-countdown-wordpress-plugin/4929462?ref=WPExplorer) - The Product Countdown WordPress Plugin is the most powerful scarcity plugin ever created for WooCommerce. With just a few clicks you can create scarcity-based countdown-timers when a WooCommerce product is on sale.
 
+- [Aftercare Evidence for WooCommerce](https://proofbound-work.com/plugins/aftercare-evidence-for-woocommerce/) - Order-linked damage, quality and warranty evidence intake for WooCommerce: signed-in customers attach photos and statements to the order they own, and the files stay on the merchant's server.
+
 ## Forms
 
 - [WPForms](https://wpforms.com/) - WPForms is the most beginner friendly WordPress contact form plugin. We use it on WPBeginner and all of our other websites. WPForms was built by the same team as WPBeginner with a single goal: Make a WordPress forms plugin that’s both easy and powerful.
