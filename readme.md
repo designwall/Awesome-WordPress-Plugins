@@ -58,6 +58,7 @@ If you'd like to know more about the people who are putting this together you ca
 - [Awesome Flickr Gallery ](https://wordpress.org/plugins/awesome-flickr-gallery-plugin/) - Create a photo gallery of your Flickr photos on your WordPress enabled Website enabling you to customize it the way you like it.
 - [Responsive Photo Gallery](https://wordpress.org/plugins/responsive-photo-gallery/) - Responsive Photo Gallery Allow You Add Unlimited Images To Photo Gallery Integrated With Light Box Preview Using Fade Animation Effect
 - [WP Easy Gallery](https://wordpress.org/plugins/wp-easy-gallery/) - WP Easy Gallery is the best free WordPress gallery plugin. WP Easy Gallery allows you to easily create and manage multiple photo galleries through a simple admin interface.
+- [Squaremetry Floor Plan Embed](https://github.com/Squaremetry/squaremetry-floor-plan-embed) - Free WordPress Gutenberg block (API v3) and shortcode plugin for embedding interactive 2D and 3D floor plans on property listings and project pages. Zero external JS libraries, lazy-loaded iframe, strict URL allowlist, 7 languages, GPLv2+.
 
 ## Slider
 
